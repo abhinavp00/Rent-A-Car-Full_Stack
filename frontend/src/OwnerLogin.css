@@ -1,0 +1,97 @@
+/* Full page background */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  /* 🚗 Background image */
+  background-image: url("https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* dark overlay for clarity */
+  background-color: rgba(0,0,0,0.45);
+  background-blend-mode: darken;
+  padding: 20px;
+}
+
+/* Login card */
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  background: rgba(255, 255, 255, 0.90);
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Title */
+.login-title {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 26px;
+}
+.login-title sub {
+  display: block;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Form */
+.login-form label {
+  font-weight: 600;
+  margin-top: 10px;
+  display: block;
+}
+
+.item {
+  width: 100%;
+ 
+  padding: 12px;
+  margin-top: 6px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #e7bbbb;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+  color: black;
+  background-color: #141414;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.login-btn:hover {
+  background: #0056c7;
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 20px;
+  }
+
+  .login-title {
+    font-size: 22px;
+  }
+}
+.login-p{
+  color: #000;
+}
+.login-p:hover{
+
+  color:red;
+}

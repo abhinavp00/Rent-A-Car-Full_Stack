@@ -1,0 +1,109 @@
+/* Full-page container */
+.custreg-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  font-family: 'Poppins', sans-serif;
+  background-image: 
+    linear-gradient(135deg, rgba(31, 28, 44, 0.7), rgba(146, 141, 171, 0.7)),
+    url("https://images.pexels.com/photos/164634/pexels-photo-164634.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260"); /* Replace with your Defender image URL */
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Card */
+.custreg-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 400px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  color: #fff;
+  text-align: center;
+}
+
+/* Title */
+.custreg-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #FFD700;
+}
+
+.custreg-title sub {
+  display: block;
+  font-size: 14px;
+  color: #eee;
+  margin-top: 5px;
+}
+
+/* Form */
+.custreg-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+}
+
+/* Labels */
+.custreg-form label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+/* Inputs */
+.custreg-form input {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  transition: 0.3s;
+}
+
+.custreg-form input::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+.custreg-form input:focus {
+  background: rgba(255,255,255,0.3);
+}
+
+/* Buttons */
+.custreg-btn-primary, .custreg-btn-secondary {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.custreg-btn-primary {
+  background: #FFD700;
+  color: #000;
+  font-weight: 600;
+}
+
+.custreg-btn-primary:hover {
+  background: #ffc107;
+}
+
+.custreg-btn-secondary {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+  margin-top: 5px;
+}
+
+.custreg-btn-secondary:hover {
+  background: rgba(255,255,255,0.2);
+}

@@ -1,0 +1,253 @@
+/* ---------- GLOBAL ---------- */
+.premium-app {
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* ---------- NAVBAR ---------- */
+/* ---------- PREMIUM NAVBAR ---------- */
+.premium-navbar {
+  width: 100%;
+  padding: 20px 40px;
+  backdrop-filter: blur(10px);
+  background: rgba(0, 0, 0, 0.4);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  position: fixed;
+  top: 0;
+  z-index: 999;
+}
+
+/* Flex wrapper for brand + menu (container-fluid) */
+.premium-navbar .container-fluid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-right:100px ;
+}
+
+/* Brand Styling */
+.premium-brand-text {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffd700;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+}
+
+.premium-brand-sub {
+  font-size: 12px;
+  margin-left: 6px;
+  color: #d0d0d0;
+}
+
+/* ---------- NAV MENU ---------- */
+.navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-item {
+  position: relative;
+}
+
+.nav-link {
+  color: #eee !important;
+  font-size: 16px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ffd700 !important;
+}
+
+/* ---------- ABOUT US POPUP ---------- */
+.premium-aboutus-popup {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(12px);
+  padding: 15px;
+  border-radius: 10px;
+  z-index: 1000;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- MOBILE NAV ---------- */
+.navbar-toggler {
+  border: none;
+  outline: none;
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+
+
+/* ---------- HERO SECTION ---------- */
+.premium-hero-section {
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1525609004556-c46c7d6cf023")
+    no-repeat center center/cover; /* Premium Car Background */
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.premium-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 10, 0.6);
+  backdrop-filter: blur(2px);
+}
+
+.premium-hero-content {
+  position: relative;
+  text-align: center;
+  z-index: 2;
+  max-width: 700px;
+}
+
+/* ---------- SEARCH BOX ---------- */
+.premium-search-box {
+  margin-bottom: 20px;
+}
+
+.premium-search-input {
+  width: 75%;
+  padding: 14px 20px;
+  border-radius: 40px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.85);
+  color: #000;
+  transition: 0.3s ease;
+}
+
+.premium-search-input:focus {
+  background: #fff;
+  transform: scale(1.03);
+}
+
+/* ---------- HERO TEXT ---------- */
+.premium-hero-title {
+  font-size: 45px;
+  font-weight: 700;
+  margin: 10px 0;
+  text-shadow: 0 3px 8px rgba(0, 0, 0, 0.5);
+}
+
+.premium-hero-subtitle {
+  font-size: 20px;
+  font-weight: 300;
+  color: #e0e0e0;
+  margin-bottom: 20px;
+}
+
+/* ---------- SEARCH DROPDOWN ---------- */
+.premium-search-results {
+  list-style: none;
+  margin-top: 15px;
+  padding: 0;
+}
+
+.premium-search-item {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 10px;
+  margin: 5px auto;
+  width: 60%;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.premium-search-item:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ---------- FOOTER ---------- */
+.premium-footer {
+  background: #0e0e0e;
+  padding: 50px 20px;
+  margin-top: 0;
+}
+
+.premium-footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.premium-footer-section {
+  width: 30%;
+  min-width: 250px;
+  margin-bottom: 20px;
+}
+
+.premium-footer-logo {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.premium-footer-about {
+  color: #bbbbbb;
+  margin-top: 10px;
+}
+
+.premium-footer-title {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.premium-footer-list {
+  list-style: none;
+  padding: 0;
+}
+
+.premium-footer-list li {
+  margin: 8px 0;
+}
+
+.premium-footer-list a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.premium-footer-list a:hover {
+  color: #fff;
+}
+
+.premium-footer-social a {
+  margin-right: 12px;
+  font-size: 22px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.premium-footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #333;
+  color: #777;
+  font-size: 14px;
+}

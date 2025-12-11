@@ -1,0 +1,164 @@
+/* ------ CAR SECTION ------ */
+.car-section {
+  padding: 60px 40px;
+  background: linear-gradient(to bottom right, #0a0a0a, #1a1a1a);
+  min-height: 100vh;
+}
+
+.car-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  color: #ffd700;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* ------ GRID ------ */
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 35px;
+  padding: 20px;
+}
+
+/* ------ CAR CARD ------ */
+.car-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  color: white;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.car-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 40px rgba(255, 215, 0, 0.35);
+}
+
+/* ------ CAR IMAGE ------ */
+.car-img {
+  width: 100%;
+  height: 300px !important;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 15px;
+  box-shadow: 0 0 18px rgba(0,0,0,0.4);
+}
+
+/* ------ TEXT ------ */
+.car-card h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.car-card p {
+  font-size: 16px;
+  margin: 4px 0;
+}
+
+.car-card strong {
+  color: #ffd700;
+}
+
+/* ------ BUTTON ------ */
+.book-btn {
+  margin-top: 15px;
+  padding: 12px 15px;
+  background: #ffd700;
+  border: none;
+  width: 100%;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 17px;
+  transition: 0.3s ease;
+}
+
+.book-btn:hover {
+  background: #e6c200;
+  transform: scale(1.03);
+}
+.footer {
+  background: #111827; /* gray-900 */
+  color: #d1d5db; /* gray-300 */
+  padding: 50px 20px;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+}
+
+.footer-logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.footer-about {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-title {
+  color: #fff;
+  font-size: 18px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-list li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.footer-list a {
+  color: #d1d5db;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-list a:hover {
+  color: #fff;
+}
+
+.footer-social {
+  margin-top: 15px;
+  display: flex;
+  gap: 15px;
+  font-size: 22px;
+}
+
+.footer-social a {
+  color: #d1d5db;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 25px;
+  margin-top: 30px;
+  border-top: 1px solid #374151; /* gray-700 */
+  font-size: 14px;
+  color: #9ca3af; /* gray-400 */
+}

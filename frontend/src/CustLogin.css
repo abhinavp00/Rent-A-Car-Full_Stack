@@ -1,0 +1,112 @@
+/* Full page background */
+.owner-login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  /* 🚗 Car background */
+  background-image: url("https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* Dark overlay for clarity */
+  background-color: rgba(0, 0, 0, 0.45);
+  background-blend-mode: darken;
+
+  padding: 20px;
+}
+
+/* Login Card */
+.owner-login-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 30px 35px;
+
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Title */
+.owner-login-title {
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ffd700;
+}
+
+.owner-login-title sub {
+  display: block;
+  font-size: 14px;
+  margin-top: 5px;
+  color: #f0f0f0;
+}
+
+/* Form */
+.owner-login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Label */
+.owner-label {
+  font-size: 15px;
+  margin-top: 15px;
+  font-weight: 500;
+  color: #ddd;
+}
+
+/* Input fields */
+.owner-input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+
+  border-radius: 10px;
+  border: 1px solid #cfcfcf;
+  font-size: 15px;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  outline: none;
+}
+
+.owner-input::placeholder {
+  color: #e2e2e2;
+}
+
+/* Button */
+.owner-login-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 25px;
+
+  background: #ffd700;
+  color: #000;
+  font-size: 17px;
+  font-weight: 600;
+
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.owner-login-btn:hover {
+  background: #ffca00;
+  transform: translateY(-2px);
+}
+
+/* Small glow effect */
+.owner-login-btn:active {
+  transform: scale(0.98);
+}

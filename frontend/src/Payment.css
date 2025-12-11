@@ -1,0 +1,70 @@
+.payment-container {
+  max-width: 500px;
+  margin: 80px auto;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #fff;
+  text-align: center;
+}
+
+.payment-title {
+  font-size: 32px;
+  color: #ffd700;
+  margin-bottom: 20px;
+}
+
+.payment-subtitle {
+  text-align: left;
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #ffd700;
+}
+
+.payment-methods {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.payment-methods label {
+  display: block;
+  padding: 10px 0;
+  font-size: 16px;
+}
+
+.card-details input,
+.upi-box input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+
+.card-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.pay-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 25px;
+  background: #ffd700;
+  color: #000;
+  border: none;
+  font-size: 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pay-btn:hover {
+  background: #e3c000;
+}
